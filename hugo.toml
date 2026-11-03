@@ -33,7 +33,7 @@ defaultContentLanguageInSubdir = false
       initials = "首页"
 
     [[languages.cn.menu.main]]
-      name = "UCagent"
+      name = "UCAgent"
       url = "https://ucagent.open-verify.cc/content/00_index/"
       weight = 1
 
@@ -61,8 +61,8 @@ defaultContentLanguageInSubdir = false
 
     [[languages.en.menu.main]]
        identifier = "ucagent"
-       title = "UCagent"
-       name = "UCagent"
+       title = "UCAgent"
+       name = "UCAgent"
        url = "https://ucagent.open-verify.cc/content/00_index/"
        weight = 1
 
