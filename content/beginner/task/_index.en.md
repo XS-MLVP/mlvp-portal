@@ -8,7 +8,7 @@ summary: "Learn the Unity Chip framework and tools through hands-on practice, an
 weight: 2
 task_closed: false
 home_page_show: true
-schedule: 2
+schedule: 4
 ---
 
 **Welcome to the Unity Chip Beginner Village**. Whether you are a first or second-year computer science student, a hardware engineer looking to try innovative verification methods, or a software engineer curious about open-source chips, you can **formally enter the world of chip verification through this simple and easy-to-learn beginner task** and explore the world of open-source processors.

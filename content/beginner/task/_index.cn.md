@@ -8,8 +8,16 @@ summary: "通过实战来了解“万众一芯”框架和工具，完成一次�
 weight: 2
 task_closed: false
 home_page_show: true
-schedule: 2
+schedule: 4
 ---
+
+<!--
+ * @Description:
+ * @Author: Sauron
+ * @Date: 2026-12-04 18:25:45
+ * @LastEditTime: 2026-12-07 11:14:29
+ * @LastEditors: Sauron
+-->
 
 **欢迎来到“万众一芯”新手村**。无论你是大一大二计算机专业的学生，想尝试全新验证方法的硬件工程师，还是对开源芯片感到好奇的软件工程师，都可以**通过这一套简单易学的新手任务，正式入门芯片验证**，进入开源处理器的世界。
 

@@ -1,9 +1,17 @@
 ---
 title: "\"UnityChip\" Open Verification Platform"
 date: 2015-01-01
-summary: "Enabling every developer to participate in RISC-V processor verification"
+summary: "Reconstructing chip verification with AI, making verification intelligent and efficient"
 layout: about
 ---
+
+<!--
+ * @Description:
+ * @Author: Sauron
+ * @Date: 2026-12-04 18:25:45
+ * @LastEditTime: 2026-12-07 11:11:31
+ * @LastEditors: Sauron
+-->
 
 ## 1. Who We Are
 &emsp;&emsp;**"UnityChip" (UnityChip) is an open-source chip verification platform dedicated to reconstructing chip verification through AI and software approaches.** The platform provides a suite of tools that support writing chip unit tests in software languages such as Python, while remaining compatible with traditional UVM verification frameworks, enabling software engineers to participate in chip verification as well. The UCAgent verification agent can **significantly lower the barrier to verification and improve verification efficiency**. The open-source high-performance RISC-V processor core "XiangShan" is one of the first projects to use this platform.

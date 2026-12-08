@@ -1,6 +1,6 @@
 ---
-title: "Empowering Every Developer to Participate in"
-sub: "Processor Verification"
+title: "Reinventing Chip Verification with AI"
+sub: "for Smarter, More Efficient Workflows"
 description: '"UnityChip" is an open-source chip verification platform dedicated to reinventing chip verification through AI and software.'
 description_sub:
   - 'The platform has independently developed a suite of open-source tools that significantly improve verification efficiency, lower the barrier to entry, and enable crowdsourced verification.'
