@@ -53,10 +53,7 @@
 				<div class="intro-section bg-cover h-100" style="background-image: url('{{ "/images/intro_bg.jpg" | relURL }}');">
 					<div class="intro-word">
 						<div class="intro-font fw-bold">{{ .Params.title }}</div>
-						<div class="d-flex align-items-center flex-wrap">
-							<img src="{{ "/images/RISC-V.png" | relURL }}" />
-							<span class="intro-font fw-bold">{{ .Params.sub }}</span>
-						</div>
+						<div class="intro-font fw-bold">{{ .Params.sub }}</div>
 						{{ if .Params.Description }}
 						<div class="intro-text" style="margin-top: 1.5rem">
 							{{ .Params.Description }}
@@ -181,8 +178,9 @@ padding-bottom: 2rem"
 				{{ if .Params.summary }}
 				<div class="beginner-desc">{{ .Params.summary }}</div>
 				{{ end }}
-				<!--1即将上线 2正在进行 3报名中-->
-				{{ if eq site.Language.Lang "cn" }}
+				{{ if eq .Params.schedule 4 }}
+				<span class="text-primary fw-bold"><i class="fas fa-check-circle" aria-hidden="true"></i> {{ if eq site.Language.Lang "cn" }}已结束{{ else }}Ended{{ end }}</span>
+				{{ else if eq site.Language.Lang "cn" }}
 				{{ if eq .Params.schedule 1 }}
 				<img src="{{ "/images/beginner_0.png" | relURL }}" width=98>
 				{{ else if eq .Params.schedule 2 }}
