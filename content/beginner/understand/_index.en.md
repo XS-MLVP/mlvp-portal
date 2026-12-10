@@ -1,66 +1,63 @@
 ---
-title: "\"UnityChip\" Open Verification Platform"
-date: 2015-01-01
-summary: "Enabling every developer to participate in RISC-V processor verification"
+title: "UnityChip Open Verification Platform"
+date: 2026-12-10
+summary: "Reinventing Chip Verification with AI for Smarter, More Efficient Workflows"
 layout: about
 ---
 
 ## 1. Who We Are
-&emsp;&emsp;**"UnityChip" (UnityChip) is an open-source chip verification platform dedicated to reconstructing chip verification through AI and software approaches.** The platform provides a suite of tools that support writing chip unit tests in software languages such as Python, while remaining compatible with traditional UVM verification frameworks, enabling software engineers to participate in chip verification as well. The UCAgent verification agent can **significantly lower the barrier to verification and improve verification efficiency**. The open-source high-performance RISC-V processor core "XiangShan" is one of the first projects to use this platform.
 
-&emsp;&emsp;We aim to gather the strength of software and hardware engineers, university students, and geeks, **making it possible for "ten thousand people to jointly participate in verifying a single chip" through innovative verification technologies and open collaboration models.** We look forward to working with you to **transform chip verification from "labor-intensive" to "intelligent and efficient," jointly building a new paradigm of AI-driven chip verification.**
- 
+UnityChip is an open-source chip verification platform that uses AI and software to rethink how chips are verified.
+
+We develop open-source tools that **cover the entire chip verification workflow**, improving efficiency and making verification easier to get started with. Our chip verification agent, UCAgent, automates the workflow with AI and improves verification efficiency by orders of magnitude.
+
+Through new verification techniques and open collaboration, we invite you to help **shift chip verification from labor-intensive work to smarter, more efficient workflows** and shape what AI-driven chip verification can become.
 
 ## 2. Core Advantages
-### 1. Verification Agent [UCagent](https://ucagent.open-verify.cc/content/00_index/), Significantly Improving Verification Efficiency
 
-&emsp;&emsp;UCAgent, based on a large language model, greatly lowers the barrier to participation in chip verification and can substantially improve verification efficiency. UCAgent can be integrated with general-purpose agents and collaborate with developers on verification, bringing unit-level hardware verification into a new AI-driven intelligent era.
+### 1. AI-Driven Automation Across the Verification Workflow
 
-### 2. Multi-language Verification Support, No Need to Learn New Languages
+**UCAgent, the first open-source chip verification agent**, automates everything from environment setup and test generation to results analysis. This improves verification efficiency by orders of magnitude. **Work that used to take one to two months can now be completed in a few hours.**
 
-&emsp;&emsp;Through open-source tools, hardware circuits can be converted into multiple languages such as Python, C++, and Java. Developers can use a single command to complete the full process of converting from RTL-level to multi-language software packages, enabling verification in the language they are most proficient in.
+### 2. Software Ecosystem: Multilingual Verification and UVM Compatibility
 
-### 3. Integrated Software Ecosystem, Enabling Hardware-Software Co-verification
+- **Verify in a language you already know.** A single command wraps Verilog as a package for Python, Java, C++, or other high-level languages, so developers can verify chips using familiar tools.
+- **Use an advanced verification framework with existing UVM environments.** The Python-based Toffee framework retains traditional verification features and adds capabilities from the software ecosystem.
 
-- **Provides multi-language advanced verification frameworks**: Built on Python, the advanced verification framework toffee supports traditional verification features while introducing new ones brought by the software ecosystem.
+### 3. Open-Source Tools with Flexible Integration and Extensions
 
-- **Establishes UVM multi-language communication**: Reuse UVM verification environments, write reference models and test cases in mainstream languages, and directly communicate with UVM using C++, Python, and other languages.
+Picker, Toffee, and UCAgent are open source, with code that developers can inspect, customize, and extend. Integration between UCAgent and MC Formal in collaboration with Huada Jiutian makes it easier to write formal verification checks. Work with the FMAgent team at Shanghai Jiao Tong University enables automatic generation of specifications from RTL.
 
-## 3. Platform Activities
-&emsp;&emsp;**"UnityChip" is open to developers of all backgrounds.** Whether you are a hardware engineer looking to try new verification methods, a software engineer interested in open-source chips or chip verification, or a currently enrolled computer science student, you can participate in "UnityChip" activities.
+### 4. International Recognition and Industry Adoption
 
-&emsp;&emsp;**We provide open-source verification tools and frameworks, as well as the open-source verification agent UCAgent.** By leveraging the software testing ecosystem for chip verification, developers from all backgrounds can smoothly participate in chip verification. **Additionally, learning resources and mentor guidance are available to help you get started with verification.**
+- **Research results** have appeared at ISCA, a leading international computer architecture conference, and ASP-DAC, a major international conference in electronic design automation (EDA).
+- **The research team** has presented its work to the global RISC-V community at the European and China RISC-V summits for three consecutive years.
+- **UCAgent** has been deployed at several EDA companies and chipmakers and was officially launched at the 2026 World Artificial Intelligence Conference.
 
-### 1. [Beginner Tasks](https://open-verify.cc/beginner/task/) (Enrollment Open on a Long-term Basis)
+## 3. Products and Services
 
-&emsp;&emsp;This is a learning and hands-on task designed for beginners, aimed at helping you **master the fundamental concepts and core skills of chip verification through a complete workflow.** We will build the first bridge to the open-source chip world for you, from tool installation to module verification.
+UnityChip provides a complete solution, from core verification tools to an AI agent. Its open-source community supports developers across industries.
 
-&emsp;&emsp;Beginner tasks consist of learning and hands-on practice. After completing 4 lectures, you will undertake a practical exercise, ultimately submitting corresponding verification code and a verification report. Upon passing the review, you will receive a "UnityChip" peripheral gift package worth 99 yuan.
+![UnityChip open verification ecosystem, including the software toolchain, UCAgent, the open-source community, and enterprise services](verification-ecosystem.png)
 
-### 2. Hackathon (Online/Offline)
+- **Software toolchain (Picker, Toffee, XSpdb).** Package RTL for Python and other languages so developers can verify chips with familiar tools. Toffee brings additional capabilities from the software ecosystem to verification.
+- **AI verification agent (UCAgent).** Built on large language models, UCAgent automates the entire workflow, from analyzing requirements and generating test cases to running simulations and preparing reports, improving both efficiency and quality.
+- **Open-source community.** Students, companies, research institutions, and enthusiasts learn from one another, solve practical problems, and help build the open verification ecosystem.
+- **Design and verification services.** We help companies, teams, and individual developers design and verify small to medium-sized RTL projects.
+- **Custom enterprise services.** We provide UCAgent-based customization for companies, including tool integration and feature adaptation.
 
-&emsp;&emsp;The Hackathon **focuses on the core modules of the open-source high-performance RISC-V processor "XiangShan,"** inviting developers to take on **AI-driven chip verification tasks.** Hackathons are **held periodically,** with announcements published on the official WeChat account / official website. Previous events can be found [here](https://mp.weixin.qq.com/s/-q1_HlLvmTB4gSxSEzYc8A).
+## 4. Open Collaboration
 
-&emsp;&emsp;Through the Hackathon, developers can gain an in-depth understanding of the XiangShan processor, experience the efficient verification brought by UCAgent, engage face-to-face with technical experts, and win bonuses and official certification. Outstanding achievements will directly contribute to the improvement of the XiangShan processor.
+Chip verification is one of the most time-consuming and expensive stages of chip design. **UnityChip brings open, AI-driven verification methods into industry practice to help verification teams overcome efficiency bottlenecks.**
 
-## 4. Enterprise Collaboration
+**We welcome close collaboration with chip companies.** We offer free design and verification services for small to medium-sized RTL projects to companies, teams, and individual developers. Companies can also deploy the UnityChip toolchain internally and tailor it to their projects to build more efficient verification workflows.
 
-&emsp;&emsp;Chip verification is one of the most time-consuming and costly stages in the chip design process. **"UnityChip" is committed to bringing open and intelligent verification methods into enterprise practice, helping verification teams break through efficiency bottlenecks.**
+If you are exploring more flexible verification methods or looking to integrate AI-driven tools, we would like to hear from you. Email us at [unitychip@bosc.ac.cn](mailto:unitychip@bosc.ac.cn).
 
-&emsp;&emsp;**We welcome chip enterprises to engage in deep collaboration with "UnityChip."** On one hand, enterprises can publish verification tasks to the platform, leveraging the wisdom of global developers to achieve crowdsourced chip verification. On the other hand, the UnityChip toolchain can be deployed within the enterprise environment, customized and adapted to actual project requirements, helping teams establish more efficient verification workflows.
+## Contact Us
 
-&emsp;&emsp;Whether exploring more flexible verification models or introducing AI-driven tool capabilities, we look forward to communicating with you and jointly building a new paradigm of AI-driven chip verification. Feel free to contact us via email: unitychip@bosc.ac.cn
+![QR codes for the official UnityChip WeChat account and technical discussion group 600480230](contact-qr-codes.png)
 
----
-
-- **"UnityChip" Official Website**: https://open-verify.cc/
-
-- **"UnityChip" Official Email**: unitychip@bosc.ac.cn;
-
-- **"UnityChip" Official WeChat Account**: UnityChip UnityChip
-
-- **"UnityChip" Official Discussion Group**: 600480230
-
-- **GitHub**: https://github.com/XS-MLVP/UnityChipForXiangShan
-
-- **GitLink**: https://www.gitlink.org.cn/XS-MLVP/UnityChipForXiangShan
+- **Website:** [open-verify.cc](https://open-verify.cc/)
+- **GitHub:** [https://github.com/XS-MLVP](https://github.com/XS-MLVP)
+- **Email:** [unitychip@bosc.ac.cn](mailto:unitychip@bosc.ac.cn)

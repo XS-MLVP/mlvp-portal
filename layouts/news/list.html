@@ -19,12 +19,12 @@
             </div>
             <div class="news-card-body">
                 <div class="news-card-meta">
-                    <span class="news-card-tag">文章</span>
+                    <span class="news-card-tag">{{ if eq site.Language.Lang "cn" }}文章{{ else }}Article{{ end }}</span>
                     <span class="news-card-date">{{ .Date.Format "2006-01-02" }}</span>
                 </div>
                 <h2 class="news-card-title">{{ .Title }}</h2>
                 <div class="news-card-footer">
-                    <span class="news-card-btn">阅读更多 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></span>
+                    <span class="news-card-btn">{{ if eq site.Language.Lang "cn" }}阅读更多{{ else }}Read more{{ end }} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></span>
                 </div>
             </div>
         </a>
@@ -32,7 +32,7 @@
     </div>
 
     <div class="news-load-more-container" id="load-more-container">
-        <button class="news-load-more-btn" id="load-more-btn">加载更多</button>
+        <button class="news-load-more-btn" id="load-more-btn">{{ if eq site.Language.Lang "cn" }}加载更多{{ else }}Load more{{ end }}</button>
     </div>
 </div>
 
